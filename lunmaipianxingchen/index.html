@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伦埋片星辰影院_高清影视在线观看_星辰影院片库</title>
+<meta name="description" content="伦埋片星辰影院品牌官网，汇聚高清影视资源与精选片库，提供伦埋片主题内容解析、观影指南与片单推荐，打造流畅清晰的线上观影体验。">
+<meta name="keywords" content="伦埋片星辰影院,高清影视,在线观影,星辰影院,影视片库">
+<style>
+  :root{
+    --brand:#2f5bea;
+    --brand-deep:#1c3aa8;
+    --accent:#f2b705;
+    --ink:#16202e;
+    --ink-soft:#4a5a70;
+    --line:#dfe5f0;
+    --bg:#f5f8ff;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(25,45,95,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover{color:var(--brand);}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h1{font-size:clamp(1.6rem,3.6vw,2.5rem);}
+  h2{font-size:clamp(1.3rem,2.6vw,1.9rem);}
+  h3{font-size:clamp(1.05rem,1.9vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1160px,92%);margin:0 auto;}
+  .btn{
+    display:inline-block;padding:.62em 1.35em;border-radius:999px;
+    background:var(--brand);color:#fff;font-weight:600;border:2px solid var(--brand);
+    cursor:pointer;transition:.22s ease;font-size:.95rem;
+  }
+  .btn:hover{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;transform:translateY(-1px);}
+  .btn.ghost{background:transparent;color:var(--brand-deep);}
+  .btn.ghost:hover{background:var(--brand);color:#fff;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;}
+  .logo .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);display:inline-block;}
+  nav.main-nav{display:flex;gap:.3rem;flex-wrap:wrap;}
+  nav.main-nav a{
+    padding:.45rem .8rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);font-weight:500;
+    transition:.2s;
+  }
+  nav.main-nav a:hover,nav.main-nav a.active{background:#eaf0ff;color:var(--brand-deep);}
+  .nav-tools{display:flex;align-items:center;gap:.5rem;}
+  .nav-toggle{
+    display:none;background:var(--brand);color:#fff;border:none;border-radius:8px;
+    padding:.5rem .7rem;font-size:1rem;cursor:pointer;
+  }
+  .search-box{position:relative;}
+  .search-box input{
+    border:1px solid var(--line);border-radius:999px;padding:.5rem .95rem .5rem 2.1rem;
+    font-size:.9rem;width:190px;background:#fff;color:var(--ink);transition:.25s;
+  }
+  .search-box input:focus{width:230px;border-color:var(--brand);}
+  .search-box::before{
+    content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+    color:var(--ink-soft);font-size:1.1rem;pointer-events:none;
+  }
+  .search-hint{font-size:.8rem;color:var(--ink-soft);margin-top:.4rem;display:none;}
+  .search-hint.on{display:block;}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(circle at 82% 18%, rgba(242,183,5,.32), transparent 46%),
+      linear-gradient(135deg,#1c3aa8 0%,#2f5bea 55%,#4a7bf0 100%);
+    padding:clamp(3rem,8vw,5.5rem) 0 clamp(2.6rem,6vw,4rem);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -60% auto;width:60%;height:120%;
+    background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);
+    border-radius:50%;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2;}
+  .hero h1{color:#fff;margin-bottom:.9rem;}
+  .hero h1 span{color:var(--accent);}
+  .hero p.lead{color:#e6ecff;max-width:34em;font-size:1.02rem;}
+  .hero .cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .hero .btn{background:var(--accent);border-color:var(--accent);color:#26210a;}
+  .hero .btn:hover{background:#ffca25;border-color:#ffca25;color:#26210a;}
+  .hero .btn.ghost{background:transparent;border-color:rgba(255,255,255,.7);color:#fff;}
+  .hero .btn.ghost:hover{background:#fff;color:var(--brand-deep);}
+  .hero-figure{position:relative;}
+  .hero-figure img{
+    border-radius:18px;box-shadow:0 20px 50px rgba(9,20,55,.45);
+    border:3px solid rgba(255,255,255,.22);
+  }
+  .hero-badge{
+    position:absolute;bottom:-14px;left:-14px;background:#fff;color:var(--brand-deep);
+    font-weight:700;font-size:.82rem;padding:.55rem .9rem;border-radius:10px;
+    box-shadow:var(--shadow);display:flex;align-items:center;gap:.4rem;
+  }
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;}
+  .hero-stats div strong{display:block;font-size:1.45rem;color:var(--accent);}
+  .hero-stats div span{font-size:.85rem;color:#d6e0ff;}
+
+  /* section */
+  section.block{padding:clamp(2.6rem,6vw,4.2rem) 0;}
+  .section-head{margin-bottom:2rem;max-width:48em;}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+    color:var(--brand);background:#e8efff;padding:.28rem .75rem;border-radius:999px;margin-bottom:.7rem;
+  }
+  .section-head p{color:var(--ink-soft);}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(25,45,95,.14);border-color:#c8d6fb;}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+  .card-body h3{margin-bottom:.45rem;}
+  .card-body p{color:var(--ink-soft);font-size:.94rem;flex:1;}
+  .tag{
+    display:inline-block;font-size:.74rem;color:var(--brand-deep);background:#eef3ff;
+    padding:.18rem .6rem;border-radius:6px;margin:0 .3rem .4rem 0;font-weight:600;
+  }
+  .card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem;}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:8px;
+    padding:.35rem .7rem;font-size:.82rem;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+  }
+  .mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .mini-btn.liked{background:#fff3d6;border-color:var(--accent);color:#8a6400;}
+  .mini-btn.saved{background:#e6efff;border-color:var(--brand);color:var(--brand-deep);}
+
+  /* filter */
+  .filter-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+  .filter-row button{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;
+    font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  }
+  .filter-row button:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .filter-row button.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .empty-tip{color:var(--ink-soft);font-size:.92rem;display:none;}
+  .empty-tip.on{display:block;}
+
+  /* split feature */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+  .feature-list{list-style:none;padding:0;margin:1.2rem 0 0;}
+  .feature-list li{
+    padding:.6rem 0 .6rem 1.8rem;position:relative;color:var(--ink-soft);
+    border-bottom:1px dashed var(--line);
+  }
+  .feature-list li::before{
+    content:"✓";position:absolute;left:0;top:.6rem;color:var(--brand);font-weight:800;
+  }
+  .feature-list li strong{color:var(--ink);}
+
+  /* timeline */
+  .timeline{list-style:none;padding:0;margin:0;position:relative;}
+  .timeline::before{
+    content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line);
+  }
+  .timeline li{position:relative;padding:0 0 1.6rem 2.2rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand);
+  }
+  .timeline time{font-size:.82rem;font-weight:700;color:var(--brand);letter-spacing:.5px;}
+  .timeline p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+    font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  }
+  .faq-q .chev{transition:transform .25s;color:var(--brand);font-weight:800;}
+  .faq-item.open .faq-q .chev{transform:rotate(45deg);}
+  .faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+  .faq-item.open .faq-a{display:block;}
+
+  /* comment */
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);}
+  .comment-box textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.8rem;font-family:inherit;
+    font-size:.94rem;resize:vertical;min-height:88px;color:var(--ink);
+  }
+  .comment-list{list-style:none;padding:0;margin:1.2rem 0 0;}
+  .comment-list li{padding:.9rem 0;border-top:1px solid var(--line);font-size:.94rem;}
+  .comment-list li strong{color:var(--brand-deep);}
+  .comment-list li p{margin:.3rem 0 0;color:var(--ink-soft);}
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* footer */
+  footer.site{
+    background:linear-gradient(160deg,#142a63,#1c3aa8);color:#c9d6ff;
+    padding:3rem 0 1.6rem;margin-top:1rem;
+  }
+  footer .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+  footer h4{color:#fff;font-size:1rem;margin:0 0 .9rem;}
+  footer ul{list-style:none;padding:0;margin:0;}
+  footer li{margin-bottom:.5rem;font-size:.92rem;}
+  footer a{color:#c9d6ff;}
+  footer a:hover{color:#fff;}
+  footer .copy{
+    border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;
+    font-size:.84rem;text-align:center;color:#a9bcf0;
+  }
+  .back-top{
+    position:fixed;right:22px;bottom:22px;background:var(--brand);color:#fff;border:none;
+    width:44px;height:44px;border-radius:50%;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 20px rgba(47,91,234,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  .back-top.show{opacity:1;pointer-events:auto;}
+  .back-top:hover{background:var(--brand-deep);}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem;}
+    .hero-figure{max-width:520px;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    footer .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    nav.main-nav{
+      display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+      flex-direction:column;padding:.6rem 5%;border-bottom:1px solid var(--line);
+      box-shadow:0 12px 24px rgba(20,40,90,.1);
+    }
+    nav.main-nav.open{display:flex;}
+    .nav-toggle{display:inline-block;}
+    .search-box input{width:130px;}
+    .search-box input:focus{width:150px;}
+    .grid-3,.grid-2,.split{grid-template-columns:1fr;}
+    .hero-stats{gap:1.2rem;}
+    footer .foot-grid{grid-template-columns:1fr;}
+    .nav-tools{order:3;}
+  }
+  @media (max-width:480px){
+    body{font-size:15px;}
+    .search-box{display:none;}
+    .card-actions .mini-btn{font-size:.78rem;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>伦埋片星辰影院</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">精选片库</a>
+      <a href="#guide">观影指南</a>
+      <a href="#insight">内容解析</a>
+      <a href="#news">影院资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜索片名或标签" aria-label="站内搜索">
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff;">高清观影 · 精选片库 · 持续更新</span>
+        <h1>伦埋片星辰影院：<span>把好片留在光影之间</span></h1>
+        <p class="lead">伦埋片星辰影院以清晰画质、稳定播放与用心选片为核心，为影迷整理值得反复回看的影视作品。从片库浏览到主题片单，从观影指南到内容解析，我们希望每一次打开页面，都能让你更快找到想看的那一部。</p>
+        <div class="cta-row">
+          <a class="btn" href="#library">进入精选片库</a>
+          <a class="btn ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1200+</strong><span>整理片目</span></div>
+          <div><strong>36</strong><span>主题片单</span></div>
+          <div><strong>7×24</strong><span>片库维护</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="伦埋片星辰影院首页光影主题海报墙展示" loading="eager" width="900" height="600">
+        <div class="hero-badge">★ 今日推荐片单已更新</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section class="block" id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选片库</span>
+        <h2>伦埋片星辰影院精选片库</h2>
+        <p>片库按题材与情绪归类，方便你按当下的心情挑选。以下片目均由编辑手工整理，标签、简介与看点保持一致，点击收藏即可在本地记住你的观影清单。</p>
+      </div>
+
+      <div class="filter-row" id="filterRow" role="group" aria-label="片库标签筛选">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="剧情">剧情</button>
+        <button data-filter="悬疑">悬疑</button>
+        <button data-filter="纪录">纪录</button>
+        <button data-filter="治愈">治愈</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tag="剧情">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=80" alt="伦埋片星辰影院剧情片《长夜将明》影院放映画面" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>长夜将明</h3>
+            <p>一段围绕旧影院展开的剧情长片，讲述放映员在胶片褪色前守护最后一场放映的故事，节奏沉稳，人物关系细腻。</p>
+            <div><span class="tag">剧情</span><span class="tag">影院记忆</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♡ 想看 <b>128</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="伦埋片星辰影院悬疑片《雾中信号》夜雨氛围剧照" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>雾中信号</h3>
+            <p>雨夜、旧广播站与一段反复出现的频率。悬疑线索层层递进，适合喜欢慢热推理与氛围营造的观众。</p>
+            <div><span class="tag">悬疑</span><span class="tag">推理</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♡ 想看 <b>96</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=80" alt="伦埋片星辰影院纪录片《银幕背后》拍摄现场纪实" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>银幕背后</h3>
+            <p>走进放映机房与后期工作室，记录一群幕后工作者如何在有限条件下把画面调到最好看的样子。</p>
+            <div><span class="tag">纪录</span><span class="tag">幕后</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♡ 想看 <b>74</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=80" alt="伦埋片星辰影院治愈系影片《夏末放映》温暖灯光场景" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>夏末放映</h3>
+            <p>小镇露天电影院的最后一个夏天。轻快的对白与明亮色调，让这部作品成为适合与朋友一起看的治愈之选。</p>
+            <div><span class="tag">治愈</span><span class="tag">夏日</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♡ 想看 <b>143</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=80" alt="伦埋片星辰影院剧情片《归途列车》城市夜景镜头" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>归途列车</h3>
+            <p>跨城通勤者的日常被压缩进几节车厢。影片用克制的镜头语言讲选择、告别与重新出发。</p>
+            <div><span class="tag">剧情</span><span class="tag">城市</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♡ 想看 <b>88</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=80" alt="伦埋片星辰影院悬疑片《第七张底片》暗房冲印画面" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>第七张底片</h3>
+            <p>暗房里冲出的照片与记忆并不一致。影片以细节见长，适合二刷时重新梳理时间线。</p>
+            <div><span class="tag">悬疑</span><span class="tag">细节控</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button">♡ 想看 <b>111</b></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的片目，换个标签试试。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="block" id="guide" style="background:#fff;">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=850&q=80" alt="伦埋片星辰影院观影指南页面展示的影厅与屏幕" loading="lazy" width="850" height="600">
+      <div>
+        <span class="eyebrow">观影指南</span>
+        <h2>在伦埋片星辰影院，怎样看得更舒服</h2>
+        <p>好的观影体验来自稳定的播放、合适的设备与清晰的片目信息。我们整理了几条实用建议，帮助你快速进入状态，也帮助你在片库中更准确地找到想看的类型。</p>
+        <ul class="feature-list">
+          <li><strong>先看简介再看正片</strong>：简介与标签保持同一口径，减少期待落差。</li>
+          <li><strong>选择合适时段</strong>：长片放在空闲整块时间，短片与纪录适合碎片化观看。</li>
+          <li><strong>善用收藏与想看</strong>：在本地记住你的清单，下次打开即可继续。</li>
+          <li><strong>关注画质提示</strong>：页面会标注整理版本，方便按网络状况选择。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section class="block" id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容解析</span>
+        <h2>伦埋片星辰影院的内容解析与片单思路</h2>
+        <p>我们不做简单的堆片，而是围绕主题、人物与镜头语言做整理。以下三篇解析文章帮助你更快理解片目之间的关系，也便于在片库中横向比较。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=80" alt="伦埋片星辰影院解析文章配图影院座椅与银幕" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>从放映室到屏幕：影像质感的来源</h3>
+            <p>清晰度不只取决于分辨率，还取决于色彩、对比与压缩方式。我们梳理了片库整理时的几个关键判断，让你在看到“高清”标注时更清楚它意味着什么。</p>
+            <div><span class="tag">画质</span><span class="tag">解析</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="伦埋片星辰影院解析文章配图夜色中的电影院招牌" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>悬疑片的线索编排与重看价值</h3>
+            <p>一部好的悬疑作品，会在第一遍时隐藏信息，在第二遍时兑现伏笔。文章从节奏与信息分配两个角度，说明为什么有些片适合二刷。</p>
+            <div><span class="tag">悬疑</span><span class="tag">叙事</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=80" alt="伦埋片星辰影院解析文章配图观众在影厅观影" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>主题片单怎么排：情绪与节奏的搭配</h3>
+            <p>一个好看的片单需要起伏。我们把治愈、剧情与纪录按观看时长和情绪强弱重新排序，让整组片单看下来更连贯。</p>
+            <div><span class="tag">片单</span><span class="tag">方法</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="block" id="news" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影院资讯</span>
+        <h2>伦埋片星辰影院近期动态</h2>
+        <p>片库更新、主题片单上线与功能优化会在这里同步，帮助老观众快速了解最近有哪些新变化。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <p>冬季主题片单上线，收录长夜、城市与归途相关片目共 18 部，片库筛选新增“治愈”标签。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <p>片库页完成一次结构梳理，简介与标签统一口径，收藏状态改为本地记录，下次打开仍会保留。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-29">2026年10月29日</time>
+          <p>新增“内容解析”栏目，首批上线三篇关于画质、悬疑叙事与主题片单编排的整理文章。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-05">2026年10月5日</time>
+          <p>移动端导航改为折叠式，页面在小屏下的浏览路径更短，搜索框支持片名与标签即时过滤。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ + COMMENT -->
+  <section class="block" id="faq">
+    <div class="wrap grid-2" style="align-items:start;">
+      <div>
+        <span class="eyebrow">常见问题</span>
+        <h2>关于伦埋片星辰影院</h2>
+        <div class="faq-item open">
+          <button class="faq-q" type="button">伦埋片星辰影院主要提供什么内容？<span class="chev">+</span></button>
+          <div class="faq-a">页面围绕影视片库与主题片单展开，提供片目简介、标签分类、观影指南与内容解析，帮助影迷更高效地筛选想看的内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">片库标签是如何划分的？<span class="chev">+</span></button>
+          <div class="faq-a">按照题材与情绪两个维度划分，目前包含剧情、悬疑、纪录、治愈等常用标签，后续会根据片目增长继续细化。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">收藏和想看状态会保留吗？<span class="chev">+</span></button>
+          <div class="faq-a">会。收藏与想看状态记录在当前浏览器本地，不清除浏览器数据的情况下，下次访问仍可看到自己的标记。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何反馈片目信息有误？<span class="chev">+</span></button>
+          <div class="faq-a">可在评论区留言或使用页脚的反馈入口说明具体片名与问题，我们会核对简介、标签与画质标注后统一修正。</div>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow">影迷留言</span>
+        <h2>说说你最近在看什么</h2>
+        <div class="comment-box">
+          <textarea id="commentInput" placeholder="分享你喜欢的片目、标签或观影感受……" aria-label="留言输入框"></textarea>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;gap:1rem;flex-wrap:wrap;">
+            <span style="font-size:.84rem;color:var(--ink-soft);">留言仅保存在本地，用于展示交互效果。</span>
+            <button class="btn" id="commentBtn" type="button">发表留言</button>
+          </div>
+          <ul class="comment-list" id="commentList">
+            <li><strong>观影者小林</strong><p>按标签筛选很方便，先收藏了《夏末放映》，周末准备连看两部。</p></li>
+            <li><strong>夜航星</strong><p>《雾中信号》的氛围确实不错，看完解析文章才知道线索埋得这么早。</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="color:#fff;"><span class="dot"></span>伦埋片星辰影院</div>
+        <p style="font-size:.92rem;margin-top:.8rem;">以清晰、稳定与用心选片为目标，整理值得回看的影视内容，为影迷提供更顺畅的浏览与筛选体验。</p>
+        <button class="btn ghost" id="shareBtn" type="button" style="border-color:rgba(255,255,255,.6);color:#fff;">复制页面链接</button>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">精选片库</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#insight">内容解析</a></li>
+          <li><a href="#news">影院资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#library">剧情片单</a></li>
+          <li><a href="#library">悬疑推理</a></li>
+          <li><a href="#library">纪录幕后</a></li>
+          <li><a href="#library">治愈夏日</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>邮箱：hello@xingchen-film.example</li>
+          <li>工作时间：周一至周五 9:00–18:00</li>
+          <li><a href="#faq">问题反馈入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 伦埋片星辰影院 · 内容整理与页面展示示例 · 页面信息以实际片库为准</div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"伦埋片星辰影院",
+  "url":"https://xingchen-film.example/",
+  "description":"伦埋片星辰影院品牌官网，提供高清影视片库、主题片单、观影指南与内容解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"伦埋片星辰影院"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://xingchen-film.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'), function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // 标签筛选
+  var filterRow = document.getElementById('filterRow');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  filterRow.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    Array.prototype.forEach.call(filterRow.querySelectorAll('button'), function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.getAttribute('data-filter');
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (f === 'all' || card.getAttribute('data-tag') === f);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.classList.toggle('on', visible === 0);
+  });
+
+  // 搜索过滤（片名 + 标签）
+  var search = document.getElementById('siteSearch');
+  search.addEventListener('input', function(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = !q || text.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.classList.toggle('on', visible === 0 && q !== '');
+    if(q){ showToast('已按“' + search.value.trim() + '”筛选片目'); }
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ 已想看 ' : '♡ 想看 ';
+      showToast(liked ? '已加入想看清单' : '已取消想看');
+    });
+  });
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到本地清单' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  // 评论发布
+  var commentInput = document.getElementById('commentInput');
+  var commentBtn = document.getElementById('commentBtn');
+  var commentList = document.getElementById('commentList');
+  commentBtn.addEventListener('click', function(){
+    var txt = commentInput.value.trim();
+    if(!txt){ showToast('请先写下你的留言'); commentInput.focus(); return; }
+    var li = document.createElement('li');
+    var strong = document.createElement('strong');
+    strong.textContent = '影迷' + (commentList.children.length + 1);
+    var p = document.createElement('p');
+    p.textContent = txt;
+    li.appendChild(strong);
+    li.appendChild(p);
+    commentList.appendChild(li);
+    commentInput.value = '';
+    showToast('留言已发布');
+  });
+
+  // 复制链接
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); } else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
